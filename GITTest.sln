@@ -1,0 +1,20 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# XPIStudio Solution File, Format Version 11.00
+Project("{0923A81A-DF4D-40B2-8C31-E36CAF3F67B4}") = "GITTest", "GITTest.mgxpiproj", "{1E378AFB-8413-4B66-A316-C07D685EE22A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x86 = Debug|x86
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1E378AFB-8413-4B66-A316-C07D685EE22A}.Debug|x86.ActiveCfg = Debug|x86
+		{1E378AFB-8413-4B66-A316-C07D685EE22A}.Debug|x86.Build.0 = Debug|x86
+		{1E378AFB-8413-4B66-A316-C07D685EE22A}.Release|x86.ActiveCfg = Release|x86
+		{1E378AFB-8413-4B66-A316-C07D685EE22A}.Release|x86.Build.0 = Release|x86
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
