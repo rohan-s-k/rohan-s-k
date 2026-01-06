@@ -49,15 +49,15 @@
     </Enablement>
   </Properties>
   <DrawProperties>
-    <RootStepID>1</RootStepID>
+    <RootStepID>2</RootStepID>
     <HasTrigger>false</HasTrigger>
   </DrawProperties>
   <Steps>
     <row_Step>
       <Properties>
         <isGoTo>false</isGoTo>
-        <ParentStepID>0</ParentStepID>
-        <SortOrder>0</SortOrder>
+        <ParentStepID>2</ParentStepID>
+        <SortOrder>1</SortOrder>
         <ID>1</ID>
         <Name>NOP</Name>
         <IFCDefinition>22</IFCDefinition>
@@ -70,6 +70,41 @@
         <isTrigger>false</isTrigger>
       </Properties>
       <iBoltService />
+      <WebServiceMigrationInfo>
+        <NotMigrated>false</NotMigrated>
+        <OutAttachmentsWarning>false</OutAttachmentsWarning>
+        <ReturnValueError>false</ReturnValueError>
+      </WebServiceMigrationInfo>
+    </row_Step>
+    <row_Step>
+      <Properties>
+        <isGoTo>false</isGoTo>
+        <ParentStepID>0</ParentStepID>
+        <SortOrder>0</SortOrder>
+        <ID>2</ID>
+        <Name>Save Message</Name>
+        <IFCDefinition>6</IFCDefinition>
+        <ProcessMode>1</ProcessMode>
+        <isTwoPhase>false</isTwoPhase>
+        <isWait4Comp>false</isWait4Comp>
+        <isSavePoint>false</isSavePoint>
+        <CallLogicFlow>false</CallLogicFlow>
+        <isReturnXML>false</isReturnXML>
+        <isTrigger>false</isTrigger>
+      </Properties>
+      <iBoltService>
+        <SaveMSG>
+          <MSGString>
+            <ExpressionVal>JyJIaUdJVCIn</ExpressionVal>
+            <ExpectedType>A</ExpectedType>
+            <Direction>I</Direction>
+          </MSGString>
+          <MSGBLOB>
+            <ExpectedType>B</ExpectedType>
+            <Direction>I</Direction>
+          </MSGBLOB>
+        </SaveMSG>
+      </iBoltService>
       <WebServiceMigrationInfo>
         <NotMigrated>false</NotMigrated>
         <OutAttachmentsWarning>false</OutAttachmentsWarning>
